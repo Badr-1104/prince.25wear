@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 600" fill="@base" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="sleeve" x2="1" y2=".22">
+      <stop stop-color="@dark"/><stop offset=".25" stop-color="@mid"/><stop offset=".51" stop-color="@base"/><stop offset=".78" stop-color="@low"/><stop offset="1" stop-color="@deep"/>
+    </linearGradient>
+    <linearGradient id="fabric" x2="1" y2=".16">
+      <stop stop-color="@dark"/><stop offset=".21" stop-color="@base"/><stop offset=".46" stop-color="@mid"/><stop offset=".82" stop-color="@base"/><stop offset="1" stop-color="@dark"/>
+    </linearGradient>
+    <linearGradient id="pocket" x2="0" y2="1">
+      <stop stop-color="@mid"/><stop offset=".13" stop-color="@base"/><stop offset=".8" stop-color="@base"/><stop offset="1" stop-color="@low"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".15" y2="1">
+      <stop stop-color="@light"/><stop offset=".27" stop-color="@base"/><stop offset=".47" stop-color="@low"/><stop offset=".74" stop-color="@mid"/><stop offset="1" stop-color="@dark"/>
+    </linearGradient>
+    <radialGradient id="hood">
+      <stop stop-color="@deep"/><stop offset=".73" stop-color="@dark"/><stop offset="1" stop-color="@low"/>
+    </radialGradient>
+    <pattern id="rib" width="3" height="10" patternUnits="userSpaceOnUse"><path d="M0 0V10" stroke="@deep" opacity=".5" stroke-width="1.5"/></pattern>
+    <pattern id="knit" width="4" height="3" patternUnits="userSpaceOnUse"><path d="M0 0l1 2 1-2 1 2 1-2" stroke="#fff" fill="none" opacity=".055" stroke-width=".75"/></pattern>
+    <path id="cuff" d="M37 521q27 9 64 10l-3 46q-10 8-36 3t-33-12z"/>
+    <path id="arm" d="M121 156c-35 22-44 39-50 77L30 407c-7 24-5 34-3 41-9 15-9 37-4 48-4 24 6 30 15 34 17 8 53 16 67 10 11-5 18-21 15-40 7-11 11-25 10-43l36-148 26-86Z"/>
+    <g id="left">
+      <use xlink:href="#cuff" fill="@low" stroke="@dark" stroke-width="2"/>
+      <use xlink:href="#cuff" fill="url(#rib)"/>
+      <use xlink:href="#arm" fill="url(#sleeve)" stroke="@dark" stroke-width="2"/>
+      <use xlink:href="#arm" fill="url(#knit)"/>
+      <path fill="@dark" opacity=".58" d="M145 298q-55 64-72 99l55-58q-17 31-22 53l20-20-10 52q-50 36-59 62l56-45q2 17-10 34l-13 39q8-10 24-15l-2 15-52 13q45 15 52 3l6-31 9-48 26-104Z"/>
+      <path fill="@light" opacity=".34" d="M42 400Q69 236 104 200L81 248l11-8Q64 305 42 400M30 464q8-40 43-57l-25 30 19-10zm-4 29q5-9 37-15l-24 14 19-2-25 12Z"/>
+      <path d="M27 448q7-15 31-27M23 496q1-13 24-18M78 537q19-17 38-18m-64-90q11-23 38-36" fill="none" stroke="@dark" opacity=".68" stroke-width="2"/>
+      <path d="M35 538q22 8 62 11" fill="none" stroke="@dark" stroke-dasharray="2 2"/>
+    </g>
+    <path id="body" d="M205 108q-28 16-84 48-15 63 17 142l-1 122-9 66q-4 46 26 51l146 13 146-13q30-5 26-51l-9-66-1-122q32-79 17-142-56-32-84-48Z"/>
+    <path id="hem" d="M149 525q151 13 302 0l-5 43q-4 12-146 11t-146-11Z"/>
+    <path id="pouch" d="M232 365q68 4 136 0 5 51 51 84v60q-119 10-238 0v-60q46-33 51-84Z"/>
+    <g id="fold">
+      <path fill="@dark" opacity=".63" d="M135 245q2 42 39 108l-20-27 13 54-20-25 13 87-13-34 4 59 21 40-23-21 8 23-18 7 4-35-5-55 3-69Z"/>
+      <path stroke="@dark" stroke-width="2" fill="none" opacity=".58" d="M128 154q-12 72 16 144l-1 121-6 59"/>
+      <path fill="@light" opacity=".3" d="M130 169l60-36-14 17 27 11q-48-2-73 8m10 63q12 54 43 89l-14-30 18 11q-34-38-47-70M140 510q8-9 37 5l-16-1 27 8Z"/>
+    </g>
+  </defs>
+  <use xlink:href="#left"/><use xlink:href="#left" transform="translate(600 0) scale(-1 1)"/>
+  <use xlink:href="#hem" fill="url(#fabric)" stroke="@dark" stroke-width="2"/><use xlink:href="#hem" fill="url(#rib)"/>
+  <use xlink:href="#body" fill="url(#fabric)" stroke="@dark" stroke-width="2"/>
+  <use xlink:href="#fold"/><use xlink:href="#fold" transform="translate(600 0) scale(-1 1)"/>
+  <path d="M174 134Q286 198 294 185t136-51l-34-21H192Z" fill="@deep" opacity=".44"/>
+  <path d="M229 365q71-9 142 0l52 81-1 67q-126 8-244 0v-66Z" fill="@low" opacity=".65"/>
+  <use xlink:href="#pouch" fill="url(#pocket)" stroke="@low" stroke-width="2"/>
+  <path d="M242 368q-8 54-59 91m175-91q8 54 59 91m-184-88q67 5 134 0m-184 133q117 8 234 0" fill="none" stroke="@low" stroke-width="2" stroke-dasharray="3 2"/>
+  <path d="M143 523q64 7 92 6l-20-3q58-8 118 5 41-9 126-9l-30 6q-143 16-286-5" fill="@dark" opacity=".42"/>
+  <use xlink:href="#body" fill="url(#knit)"/>
+  <g fill="@print" text-anchor="middle" transform="translate(300 251)">
+    <path d="M-22-32l13 9L0-38l9 15 13-9-6 21h-32ZM-15-8h30v3h-30Z"/>
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="27" font-weight="900" letter-spacing="-1.35" stroke="@print" stroke-width=".65">@brand</text>
+  </g>
+  <path fill="url(#rim)" stroke="@dark" stroke-width="2" d="M300 176q-36-23-111-43-18-5-13-24l25-56Q217 13 300 11q83 2 99 42l25 56q5 19-13 24-75 20-111 43Z"/>
+  <path fill="url(#hood)" stroke="@dark" stroke-width="3" d="M300 167Q264 117 210 93q-13-26 24-46 66-32 132 0 37 20 24 46-54 24-90 74Z"/>
+  <path fill="@deep" opacity=".6" d="M226 99q65-29 148 0l-74 68Z"/>
+  <path fill="none" stroke="@low" stroke-width="3" d="M259 21q-6 20-4 63m86-63q6 20 4 63"/>
+  <path fill="@light" opacity=".56" d="M179 118q17-79 119 44-92-102-119-44M421 118q-24-73-116 39 84-95 116-39"/>
+  <path fill="none" stroke="@dark" opacity=".53" stroke-width="2" d="M178 124q26-50 121 49M422 124q-24-50-121 49"/>
+  <path fill="none" stroke="@light" opacity=".6" stroke-width="1.5" stroke-dasharray="3 2" d="M209 94q-19-55 91-61 110 6 91 61"/>
+</svg>
